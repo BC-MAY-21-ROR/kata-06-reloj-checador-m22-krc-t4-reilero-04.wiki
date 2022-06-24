@@ -16,7 +16,7 @@ ActiveRecord::InvalidForeignKey: PG::ForeignKeyViolation: ERROR:  insert or upda
 
 The error arises because the `postgresql` database does not have administrator [root] permissions.
 
-#### Two options to solve it.
+#### Two options to solve it. (Linux)
 
 1. From postgresql as root -> terminal.
 
