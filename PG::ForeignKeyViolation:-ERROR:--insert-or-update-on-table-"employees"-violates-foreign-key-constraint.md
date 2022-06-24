@@ -18,6 +18,8 @@ The error arises because the `postgresql` database does not have administrator [
 
 #### Two options to solve it. (Linux)
 
+<img src="https://user-images.githubusercontent.com/59400167/175749249-2c56160c-fb82-4493-97bc-321dfd4dcf1c.png" alt="linux" style="zoom:5%;" />
+
 1. From postgresql as root -> terminal.
 
    1. You create a new user.
