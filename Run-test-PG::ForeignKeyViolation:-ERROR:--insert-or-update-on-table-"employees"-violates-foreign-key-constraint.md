@@ -22,7 +22,7 @@ The error arises because the `postgresql` database does not have administrator [
 
 1. From postgresql as root -> terminal.
 
-   1. You create a new user.
+   1.1 You create a new user.
    1.2 You grant administrator permission.
 
 2. Work directly, as postgresql root.
