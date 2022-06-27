@@ -17,6 +17,14 @@ file `test/controller/store_controller_test.rb`
 ```
 
 ```sh
+❯ rails test
+Running 18 tests in a single process (parallelization threshold is 50)
+Run options: --seed 37697
+
+# Running:
+
+...........E
+
 Error:
 StoresControllerTest#test_should_delete_a_store:
 ActiveRecord::InvalidForeignKey: PG::ForeignKeyViolation: ERROR:  update or delete on table "stores" violates foreign key constraint "fk_rails_b82b548cdd" on table "employees"
@@ -28,5 +36,10 @@ DETAIL:  Key (id)=(1) is still referenced from table "employees".
 
 
 rails test test/controllers/store_controller_test.rb:46
+
+......
+
+Finished in 5.897937s, 3.0519 runs/s, 4.7474 assertions/s.
+18 runs, 28 assertions, 0 failures, 1 errors, 0 skips
 ```
 
