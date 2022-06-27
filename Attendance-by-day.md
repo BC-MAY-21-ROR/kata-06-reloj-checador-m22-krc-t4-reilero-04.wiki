@@ -1,4 +1,4 @@
-## erro test
+## error test: Attendance by day
 
 ```rb
   
